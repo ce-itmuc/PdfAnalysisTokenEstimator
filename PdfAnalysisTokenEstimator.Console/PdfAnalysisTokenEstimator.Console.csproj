@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>PdfAnalysisTokenEstimator.ConsoleHost</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../PdfAnalysisTokenEstimator.Application/PdfAnalysisTokenEstimator.Application.csproj" />
+    <ProjectReference Include="../PdfAnalysisTokenEstimator.AzureOpenAiConnector/PdfAnalysisTokenEstimator.AzureOpenAiConnector.csproj" />
+    <ProjectReference Include="../PdfAnalysisTokenEstimator.PdfFileReader/PdfAnalysisTokenEstimator.PdfFileReader.csproj" />
+    <PackageReference Include="log4net" Version="3.4.0" />
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

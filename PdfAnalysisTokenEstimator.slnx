@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="PdfAnalysisTokenEstimator.Application/PdfAnalysisTokenEstimator.Application.csproj" />
+  <Project Path="PdfAnalysisTokenEstimator.AzureOpenAiConnector/PdfAnalysisTokenEstimator.AzureOpenAiConnector.csproj">
+    <BuildDependency Project="PdfAnalysisTokenEstimator.Application/PdfAnalysisTokenEstimator.Application.csproj" />
+  </Project>
+  <Project Path="PdfAnalysisTokenEstimator.Console/PdfAnalysisTokenEstimator.Console.csproj">
+    <BuildDependency Project="PdfAnalysisTokenEstimator.Application/PdfAnalysisTokenEstimator.Application.csproj" />
+    <BuildDependency Project="PdfAnalysisTokenEstimator.AzureOpenAiConnector/PdfAnalysisTokenEstimator.AzureOpenAiConnector.csproj" />
+    <BuildDependency Project="PdfAnalysisTokenEstimator.PdfFileReader/PdfAnalysisTokenEstimator.PdfFileReader.csproj" />
+  </Project>
+  <Project Path="PdfAnalysisTokenEstimator.PdfFileReader/PdfAnalysisTokenEstimator.PdfFileReader.csproj">
+    <BuildDependency Project="PdfAnalysisTokenEstimator.Application/PdfAnalysisTokenEstimator.Application.csproj" />
+  </Project>
+  <Project Path="PdfAnalysisTokenEstimator.Tests/PdfAnalysisTokenEstimator.Tests.csproj">
+    <BuildDependency Project="PdfAnalysisTokenEstimator.Console/PdfAnalysisTokenEstimator.Console.csproj" />
+  </Project>
+</Solution>
